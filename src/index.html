@@ -2,12 +2,35 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>DeviceRepairSite</title>
+  <title>Reparação/Manutenção</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
   <app-root></app-root>
+  <form name="diagnostic-request" netlify netlify-honeypot="bot-field" hidden>
+    <input name="bot-field" />
+
+    <input name="deviceType" />
+    <input name="computerFormFactor" />
+    <input name="computerOs" />
+    <input name="consolePlatform" />
+    <input name="consoleModel" />
+
+    <input name="issueDescription" />
+    <input name="issueStart" />
+    <input name="issueTrigger" />
+    <input name="onSiteService" />
+
+    <input name="fullName" />
+    <input name="email" />
+    <input name="phone" />
+    <input name="location" />
+
+    <input name="contactByEmail" />
+    <input name="contactByWhatsApp" />
+    <input name="contactByCall" />
+  </form>
 </body>
 </html>

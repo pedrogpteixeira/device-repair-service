@@ -1,0 +1,147 @@
+<form
+  name="diagnostic-request"
+  method="POST"
+  action="/thanks"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+  class="form-grid"
+>
+  <input type="hidden" name="form-name" value="diagnostic-request" />
+
+  <div class="hidden" aria-hidden="true">
+    <label>
+      Não preencher este campo:
+      <input name="bot-field" tabindex="-1" autocomplete="off" />
+    </label>
+  </div>
+
+  <div class="field">
+    <label for="deviceType">Tipo de equipamento*</label>
+    <select id="deviceType" name="deviceType" required>
+      <option value="" disabled selected hidden>Selecione uma opção</option>
+      <option value="computer">Computador</option>
+      <option value="console">Consola</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="computerFormFactor">Computador: formato</label>
+    <select id="computerFormFactor" name="computerFormFactor">
+      <option value="" disabled selected hidden>Selecione (se aplicável)</option>
+      <option value="desktop">Desktop</option>
+      <option value="laptop">Portátil</option>
+    </select>
+    <p class="small-note">Preencha apenas se for computador.</p>
+  </div>
+
+  <div class="field">
+    <label for="computerOs">Computador: sistema operativo</label>
+    <select id="computerOs" name="computerOs">
+      <option value="" disabled selected hidden>Selecione (se aplicável)</option>
+      <option value="windows">Windows</option>
+      <option value="macos">macOS</option>
+      <option value="linux">Linux</option>
+      <option value="unknown">Não sei</option>
+    </select>
+    <p class="small-note">Preencha apenas se for computador.</p>
+  </div>
+
+  <div class="field">
+    <label for="consolePlatform">Consola: sistema/plataforma</label>
+    <select id="consolePlatform" name="consolePlatform">
+      <option value="" disabled selected hidden>Selecione (se aplicável)</option>
+      <option value="playstation">PlayStation (PS4/PS5)</option>
+      <option value="xbox">Xbox</option>
+      <option value="switch">Nintendo Switch</option>
+      <option value="other">Outra</option>
+    </select>
+    <p class="small-note">Preencha apenas se for consola.</p>
+  </div>
+
+  <div class="field">
+    <label for="consoleModel">Consola: modelo</label>
+    <input id="consoleModel" name="consoleModel" type="text" placeholder="Ex.: PS5 Digital, PS4 Slim..." />
+    <p class="small-note">Opcional, mas ajuda.</p>
+  </div>
+
+  <div class="field field-full">
+    <label for="issueDescription">Descrição do problema*</label>
+    <textarea
+      id="issueDescription"
+      name="issueDescription"
+      rows="6"
+      required
+      placeholder="Ex.: não liga, aquece, faz barulho, está lento, dá erro, não lê discos..."
+    ></textarea>
+  </div>
+
+  <div class="field">
+    <label for="issueStart">Quando começou?</label>
+    <input id="issueStart" name="issueStart" type="text" placeholder="Ex.: ontem, há 2 semanas..." />
+  </div>
+
+  <div class="field">
+    <label for="issueTrigger">Aconteceu após quê?</label>
+    <input id="issueTrigger" name="issueTrigger" type="text" placeholder="Ex.: atualização, queda, troca de peças..." />
+  </div>
+
+  <div class="field">
+    <label for="onSiteService">Serviço ao domicílio</label>
+    <select id="onSiteService" name="onSiteService">
+      <option value="no" selected>Não</option>
+      <option value="yes">Sim (valor ajustado à distância)</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="location">Localidade / CP (aprox.)*</label>
+    <input id="location" name="location" type="text" required placeholder="Ex.: Porto, 4000-000" />
+  </div>
+
+  <div class="field">
+    <label for="fullName">Nome*</label>
+    <input id="fullName" name="fullName" type="text" required placeholder="O seu nome completo" />
+  </div>
+
+  <div class="field">
+    <label for="phone">Telefone</label>
+    <input id="phone" name="phone" type="tel" placeholder="Ex.: 9xx xxx xxx" />
+  </div>
+
+  <div class="field field-full">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" placeholder="Ex.: nome@exemplo.com" />
+  </div>
+
+  <div class="field field-full">
+    <label>Como prefere ser contactado?*</label>
+
+    <div class="checkbox-row">
+      <label class="checkbox">
+        <input type="checkbox" name="contactPreference" value="email" required />
+        Email
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" name="contactPreference" value="whatsapp" />
+        WhatsApp
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" name="contactPreference" value="call" />
+        Chamada
+      </label>
+    </div>
+
+    <p class="small-note">
+      Nota: para WhatsApp/Chamada, indique um telefone. Para Email, indique um email válido.
+    </p>
+  </div>
+
+  <div class="actions">
+    <button type="submit" class="submit-btn">Enviar pedido</button>
+    <p class="small-note">
+      Ao enviar, concorda em ser contactado para analisar o problema e ajudar com a melhor solução.
+    </p>
+  </div>
+</form>
